@@ -1,4 +1,4 @@
-# ProjetoCalculadora
+# Projeto Calculadora
 
 - Projeto de faculdade de Análise e Desenvolvimento de sistemas.
 
